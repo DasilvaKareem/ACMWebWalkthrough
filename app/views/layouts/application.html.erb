@@ -17,9 +17,10 @@
   </head>
  
   <body>
-  <%= render 'layouts/header' %>
-    <div class="container">
-    <%= yield %>
+    <%= render 'layouts/header' %>
+    <div class="container" style="min-height: calc(100vh - 160px); padding-top: 20px;">
+      <%= yield %>
     </div>
+    <%= render 'layouts/footer' %>
   </body>
 </html>

@@ -1,22 +1,48 @@
 <%= provide(:title, "Home") %>
+
+<div class="jumbotron text-center" style="background-color: #ffffff; border: 1px solid #d3d3d3; margin-top: 20px; border-radius: 6px;">
+  <h1>Student ACM of Memphis</h1>
+  <p class="lead">Welcome to the Association for Computing Machinery Student Chapter at the University of Memphis.</p>
+  <hr class="my-4">
+  <p>We are a community of passionate computer scientists, developers, and tech enthusiasts. We learn together, build projects, and help teach web design and development.</p>
+</div>
+
 <div class="row">
-<div class="container">
-<div class="m-t-1">
-<center>
+  <div class="col-md-6">
+    <div class="panel panel-default" style="min-height: 280px;">
+      <div class="panel-heading" style="background-color: #00498f; color: #ffffff;">
+        <h3 class="panel-title"><i class="fa fa-info-circle"></i> About ACM Memphis</h3>
+      </div>
+      <div class="panel-body">
+        <p>The ACM Student Chapter at the University of Memphis is dedicated to helping students explore the vast world of computing. Whether you are interested in software engineering, cybersecurity, game development, or web design, we have something for you!</p>
+        <p>Beyond coding, we are a tight-knit, friendly group who loves to hang out, share ideas, and host friendly <strong>Super Smash Bros.</strong> tournaments!</p>
+      </div>
+    </div>
+  </div>
 
-<h1>Student ACM of Memphis</h1>
-<p>
-
-Welcome to the Association of Computing Machinery University of Memphis Student Chapter.<br><br>
-
-Check back frequently for updates and changes as we continue to develop our website and community. <br> <br> 
-
-In the meantime, feel free to check out our latest event:
-
-</p><br>
-
-<%= image_tag("ACMSpooky.jpg", width: "75%", height:"35%") %><br>
-</center>
+  <div class="col-md-6">
+    <div class="panel panel-default" style="min-height: 280px;">
+      <div class="panel-heading" style="background-color: #00498f; color: #ffffff;">
+        <h3 class="panel-title"><i class="fa fa-user-plus"></i> How to Join</h3>
+      </div>
+      <div class="panel-body">
+        <p>Joining us is easy and open to all students interested in technology!</p>
+        <ul>
+          <li><strong>Visit Us:</strong> Drop by room <strong>Dunn Hall 147 (DH 147)</strong> any time to meet members, chat, or study.</li>
+          <li><strong>Get Connected:</strong> Join our Slack workspace at <a href="http://memphisacm.slack.com" target="_blank">memphisacm.slack.com</a> and jump into the <strong>#www</strong> channel.</li>
+          <li><strong>Meet the Team:</strong> Look out for Kareem, Josh, Brandon, Kevin, Irfan, and other officers around campus!</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </div>
-</div>
+
+<div class="row">
+  <div class="col-md-12 text-center" style="margin-top: 20px; margin-bottom: 40px;">
+    <h3>Our Community in Action</h3>
+    <p>Check out one of our recent gatherings and events!</p>
+    <div style="margin: 20px auto; max-width: 800px; border: 5px solid #ffffff; box-shadow: 0 4px 8px rgba(0,0,0,0.1); border-radius: 4px; overflow: hidden;">
+      <%= image_tag("ACMSpooky.jpg", class: "img-responsive", style: "width: 100%; height: auto;", alt: "ACM Memphis Event") %>
+    </div>
+  </div>
 </div>
