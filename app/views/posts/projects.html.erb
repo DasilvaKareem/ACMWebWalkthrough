@@ -1,2 +1,50 @@
-<h1>Posts#projects</h1>
-<p>Find me in app/views/posts/projects.html.erb</p>
+<%= provide(:title, "Projects") %>
+
+<div class="row" style="margin-top: 20px;">
+  <div class="col-md-12">
+    <div class="page-header">
+      <h1>ACM Memphis Projects</h1>
+    </div>
+    <p class="lead">Check out what we are currently working on as a community, the tools we use, and how you can get involved.</p>
+  </div>
+</div>
+
+<div class="row">
+  <div class="col-md-8">
+    <div class="panel panel-default">
+      <div class="panel-heading" style="background-color: #00498f; color: #ffffff;">
+        <h3 class="panel-title"><i class="fa fa-code-fork"></i> ACM Website Walkthrough</h3>
+      </div>
+      <div class="panel-body">
+        <p>Our main current project is this website itself! It is designed as a collaborative walkthrough to teach web design, modern web development frameworks, and collaboration using Git and GitHub.</p>
+        
+        <h4><strong>Tech Stack we are learning &amp; using:</strong></h4>
+        <ul>
+          <li><strong>Ruby on Rails:</strong> A robust, object-oriented MVC framework that is highly productive and popular in the tech industry.</li>
+          <li><strong>Bootstrap CSS:</strong> For fully responsive, mobile-first styling and quick layouts.</li>
+          <li><strong>HTML5 &amp; CSS3:</strong> Creating the layout foundation and structure.</li>
+          <li><strong>JavaScript &amp; jQuery:</strong> Enhancing the front-end user experience and interactivity.</li>
+          <li><strong>Deployment &amp; Dev Ops:</strong> Standard deployments using Capistrano, Nginx, Puma, and virtual machines.</li>
+        </ul>
+        
+        <h4><strong>How to contribute:</strong></h4>
+        <p>All students can work on their own version of the site, make improvements, and submit a pull request! Check out our GitHub repository and follow the walkthrough guidelines in the README.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="panel panel-default">
+      <div class="panel-heading" style="background-color: #00498f; color: #ffffff;">
+        <h3 class="panel-title"><i class="fa fa-lightbulb-o"></i> Other Initiatives</h3>
+      </div>
+      <div class="panel-body">
+        <p><strong>Open-Source Workshops:</strong> Learn to use Git/GitHub, Linux environments, and open-source licensing.</p>
+        <hr>
+        <p><strong>Programming Contest Prep:</strong> Collaborate on solving complex algorithmic problems and prep for competitive coding tournaments.</p>
+        <hr>
+        <p><strong>Do you have an idea?</strong> Pitch a project during our general meetings! Whether it is a mobile app, game, or web service, we have members eager to collaborate.</p>
+      </div>
+    </div>
+  </div>
+</div>
